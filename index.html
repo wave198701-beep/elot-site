@@ -24,7 +24,7 @@
     <a class="more" href="#approve">审批</a>
     <a href="#video">视频</a>
     <a href="#todo">还没做完的</a>
-    <a href="#source">源码</a>
+    <a href="#source">下载</a>
   </nav>
 </header>
 
@@ -34,7 +34,7 @@
     <h1>8 位数字员工，<br>替你盯着网店</h1>
     <div>
       <p>采数据、盯竞品、看评价、对账、写草稿。要动店铺的事，先拿来等你批。</p>
-      <p class="acts"><a class="btn" href="#video">看 43 秒视频</a><a class="btn line" href="#todo">先看还没做完的地方</a></p>
+      <p class="acts"><a class="btn" href="#source">下载试用版</a><a class="btn line" href="#video">看 43 秒视频</a><a class="btn line" href="#todo">先看还没做完的地方</a></p>
       <p class="small">Windows 桌面软件，试用阶段。自动采集和操作只支持淘宝、天猫。</p>
     </div>
   </div>
@@ -137,7 +137,7 @@
       <li><b>真实导出的表格</b>用自己做的样例测过，真实文件可能有列名认不出来。</li>
       <li><b>推送到飞书、钉钉群</b>没有往真实的群里发过。</li>
       <li><b>连续自动运行</b>没有连着跑过几天，也没试过关机一晚再补跑。</li>
-      <li><b>在别的电脑上安装</b>只在开发用的电脑上装过，没测过全新电脑、Windows 10 和卸载。</li>
+      <li><b>在别的电脑上安装</b>只在开发用的电脑上装过（Windows 11，覆盖旧版安装正常），没测过全新电脑、Windows 10 和卸载。</li>
       <li><b>各家会员套餐</b>能不能在这里用，服务商没有明确答复。数字员工只用按量计费的 API Key。</li>
     </ul>
   </section>
@@ -180,8 +180,13 @@
 </section>
 
 <section class="band tint" id="source">
-  <h2>开源，可以自己改</h2>
+  <h2>下载和源码</h2>
   <div class="src">
+    <article>
+      <h3>Windows 安装包</h3>
+      <p>试用版，约 195 MB，适用于 64 位 Windows。没有代码签名，安装时 Windows 会提示「未知发布者」，请先<a href="https://github.com/wave198701-beep/elot/releases/tag/v4.2.0-elot.1" rel="noopener">看安装说明和校验码</a>。</p>
+      <p data-link="download" data-text="下载安装包"></p>
+    </article>
     <article>
       <h3>软件源码</h3>
       <p>包含桌面软件、数字员工、审批、日报、出图和 3D 办公室。「团队服务器」是可选功能，它的服务器端代码不在里面，不连接它，其他功能照常用。</p>
@@ -191,11 +196,6 @@
       <h3>这个网站的源码</h3>
       <p>你正在看的页面，包括上面能转动的办公室。没有用框架，直接打开 index.html 就能看。</p>
       <p data-link="siteRepo" data-text="查看网站源码"></p>
-    </article>
-    <article>
-      <h3>Windows 安装包</h3>
-      <p>适用于 64 位 Windows。没有代码签名，安装时 Windows 会提示「未知发布者」。</p>
-      <p data-link="download" data-text="下载安装包"></p>
     </article>
   </div>
   <h3>从源码运行</h3>
